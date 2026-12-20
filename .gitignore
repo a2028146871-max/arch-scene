@@ -1,0 +1,22 @@
+# Local environment and Blender paths
+local.json
+project.json
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+
+# Outputs, temporary files, and local projects
+dist/
+*.zip
+*.blend
+*.blend[0-9]*
+*.exr
+*.mp4
+*.bak*
+*.log
+*.tmp
+0[0-9]_*/
+.DS_Store
+Thumbs.db

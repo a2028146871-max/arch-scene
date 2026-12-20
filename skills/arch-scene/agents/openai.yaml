@@ -1,0 +1,4 @@
+interface:
+  display_name: "建模与渲染"
+  short_description: "给出建筑名即可主动查证真实资料，也可用你提供的图文完成 Blender 复原与实渲"
+  default_prompt: "用 $arch-scene 制作建筑场景。只给名称或地点时请自行联网查证真实资料，有我提供的材料就先读，按需补查。标明出处和推定，交付可编辑的 Blender 工程与多角度实渲图。"
